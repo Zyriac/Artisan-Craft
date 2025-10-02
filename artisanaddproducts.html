@@ -1,0 +1,55 @@
+<div class="max-w-2xl mx-auto bg-gradient-to-br from-amber-50 to-rose-50 shadow-xl rounded-3xl p-10 mt-10 border border-amber-200 animate-fadeIn">
+  <h2 class="text-3xl font-extrabold text-emerald-900 mb-6 text-center tracking-wide">🌿 Craft Your Creation</h2>
+
+  <form action="artisanaddproductsprocess.php" method="POST" enctype="multipart/form-data" class="space-y-6">
+
+    <h3 class="text-lg font-semibold text-emerald-800">Product Details</h3>
+    <hr class="border-amber-200 mb-4">
+
+    <div>
+      <label for="productName" class="block text-emerald-900 font-medium text-sm mb-1 tracking-wide">Product Name</label>
+      <input type="text" id="productName" name="name" required
+        class="w-full px-4 py-2 border border-amber-300 rounded-xl focus:ring-2 focus:ring-emerald-500 hover:border-emerald-400 focus:outline-none shadow-sm bg-white transition">
+    </div>
+
+    <div>
+      <label for="description" class="block text-emerald-900 font-medium text-sm mb-1 tracking-wide">Description</label>
+      <textarea id="description" name="description" rows="4"
+        class="w-full px-4 py-2 border border-amber-300 rounded-xl focus:ring-2 focus:ring-emerald-500 hover:border-emerald-400 focus:outline-none shadow-sm bg-white transition"></textarea>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4">
+      <div>
+        <label for="price" class="block text-emerald-900 font-medium text-sm mb-1 tracking-wide">Price (₹)</label>
+        <input type="number" step="0.01" id="price" name="price" required
+          class="w-full px-4 py-2 border border-amber-300 rounded-xl focus:ring-2 focus:ring-emerald-500 hover:border-emerald-400 focus:outline-none shadow-sm bg-white transition">
+      </div>
+      <div>
+        <label for="stock" class="block text-emerald-900 font-medium text-sm mb-1 tracking-wide">Stock Quantity</label>
+        <input type="number" id="stock" name="stock_quantity" min="0"
+          class="w-full px-4 py-2 border border-amber-300 rounded-xl focus:ring-2 focus:ring-emerald-500 hover:border-emerald-400 focus:outline-none shadow-sm bg-white transition">
+      </div>
+    </div>
+
+    <h3 class="text-lg font-semibold text-emerald-800 mt-6">Product Image</h3>
+    <hr class="border-amber-200 mb-4">
+
+    <label for="productImage" class="flex flex-col items-center justify-center px-6 py-6 bg-amber-100 text-emerald-800 rounded-xl border-2 border-dashed border-amber-300 cursor-pointer hover:bg-amber-200 transition">
+      <span class="flex items-center gap-2">
+        <i class="fa-solid fa-cloud-arrow-up"></i>
+        <span id="file-name" class="font-medium text-sm">Click to Upload Product Image</span>
+      </span>
+      <input type="file" id="productImage" name="main_image" accept="image/*" class="hidden">
+    </label>
+
+    <div class="text-center pt-4">
+      <button type="submit"
+        class="bg-emerald-700 text-white px-8 py-3 rounded-xl font-semibold shadow-md hover:bg-emerald-800 hover:scale-105 transition transform duration-200 flex items-center justify-center gap-2 mx-auto">
+        <i class="fa-solid fa-upload"></i> Add Product
+      </button>
+    </div>
+
+  </form>
+</div>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
